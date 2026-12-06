@@ -1,0 +1,13 @@
+{
+  "haxe.configurations": [
+    {
+      "label": "$(tools) Custom Tools",
+      "args": [
+        ".dev/build.hxml"
+      ],
+      "files": [
+        "**/*.hx"
+      ]
+    }
+  ]
+}
